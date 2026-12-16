@@ -91,6 +91,7 @@ B.Tech AI & Data Science student at **Amrita Vishwa Vidyapeetham**. I like build
 - 🧳 [**WanderIndia**](https://github.com/saihardhikreddy/WanderIndia): AI travel planner for India with live route scanning. Flask, Llama 3.3 70B (Groq), Geoapify, Google OAuth.
 - 🖐️ [**gesture-reactions**](https://github.com/saihardhikreddy/gesture-reactions): macOS-style hand-gesture reactions (hearts, fireworks, confetti...) for any video call on Windows: Zoom, Teams and Meet through a virtual camera, WhatsApp through OBS. MediaPipe, OpenCV, PyVirtualCam.
 - 🎨 [**afterlight**](https://github.com/saihardhikreddy/afterlight): A library of 15 agent skills for UI and WebGL work (design systems, scroll stories, three.js scenes, verification workflows), with runnable offline demos, a skill linter and a desktop/phone screenshot checker.
+- 🫧 [**Liquid Glass Builder**](https://github.com/saihardhikreddy/liquid-glass-builder): Apple-style liquid glass for the web: 21 live components, a Glass Studio that exports plain CSS, vanilla WebGL2 or a Claude prompt, a page-sweep transition and Three.js glass, plus the `apple-liquid-glass-builder` Claude skill. No build step. [Live site](https://liquid-glass-builder.vercel.app).
 
 </details>
 
