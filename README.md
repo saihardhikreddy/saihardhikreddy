@@ -37,7 +37,7 @@ B.Tech AI & Data Science student at **Amrita Vishwa Vidyapeetham**. I like build
     <td width="50%" valign="top">
       <h3 align="center">🤖 Strata Cobot</h3>
       <p align="center"><b>Autonomous Ore Sorting & Haulage in ROS 2</b></p>
-      <p>A UR7e arm and a mobile robot sort and haul ore with no human in the loop. RGB-D perception, inverse kinematics, motion planning and path planning are all written from scratch, with no MoveIt 2 or Nav2.</p>
+      <p>A UR7e arm and a mobile robot sort and haul ore with no human in the loop. RGB-D perception, inverse kinematics, motion planning and path planning are all written from scratch, with no MoveIt 2 or Nav2. A local web dashboard launches each mission in one click and shows the arm camera with every detected ore labelled, the arena map with the planned paths and the robot's trail, and can drop a rock on the robot's path to watch it replan.</p>
       <p><b>Stack:</b> ROS 2, Python, Gazebo, OpenCV</p>
       <p align="center"><a href="https://github.com/saihardhikreddy/strata-cobot">👉 View Repository</a></p>
     </td>
