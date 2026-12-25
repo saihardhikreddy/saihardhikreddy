@@ -34,7 +34,7 @@ I like building complete systems from the maths up: signal chains, physics-infor
 
 **Try it:** [SentinelSpread](https://sentinelspread.vercel.app/) · [LAMMPS AI](https://gamma-lammps.vercel.app) · [GhostText for Windows](https://github.com/saihardhikreddy/ghosttext/releases/latest)
 <br>**Code:** [strata-cobot](https://github.com/saihardhikreddy/strata-cobot) · [SentinelSpread](https://github.com/saihardhikreddy/SentinelSpread) · [Sky_Forge](https://github.com/saihardhikreddy/Mini-Air-Defence-System-Sky_Forge) · [deferral-twin](https://github.com/saihardhikreddy/deferral-twin) · [Lammps-AI](https://github.com/saihardhikreddy/Lammps-AI) · [predictive-edge](https://github.com/saihardhikreddy/predictive-edge-ai-routing) · [FD-PINN](https://github.com/saihardhikreddy/FD-PINN-Beam-Inverse) · [unigenome](https://github.com/saihardhikreddy/unigenome) · [ghosttext](https://github.com/saihardhikreddy/ghosttext)
-<br>**Built with:** [Gagan Chowdary](https://github.com/gaganrasineni08) on UniGenome, and Gagan and Charan Saatvikh on Deferral Twin. The other teams are credited on their project pages.
+<br>**Built with:** [Gagan Chowdary](https://github.com/gaganrasineni08) on UniGenome and Deferral Twin. Full teams are credited on the project pages.
 
 <details>
 <summary><b>Also on the shelf</b></summary>
