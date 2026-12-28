@@ -44,6 +44,7 @@ I like building complete systems from the maths up: signal chains, physics-infor
 | :-- | :-- |
 | [**Clip Brain**](https://github.com/saihardhikreddy/clipbrain) | Clipboard history for Windows that you search by meaning, offline |
 | [**Copper Tensile**](https://github.com/saihardhikreddy/Copper-Tensile-Deformation-Informatics) | Copper pulled apart at 300, 600 and 900 K in LAMMPS, dislocations tracked in OVITO |
+| [**SeismoPulse**](https://github.com/saihardhikreddy/SeismoPulse) | Cuffless blood-pressure trend monitor on an Arduino Nano: chest vibration to fingertip pulse timing |
 | [**Liquid Glass Builder**](https://github.com/saihardhikreddy/liquid-glass-builder) | Apple-style liquid glass components, with a studio that exports the code ([site](https://liquid-glass-builder.vercel.app)) |
 | [**Issue Scout**](https://github.com/saihardhikreddy/issue-scout) | Finds fresh, unclaimed GitHub issues in projects that want help ([demo](https://saihardhikreddy.github.io/issue-scout/)) |
 | [**CloudOps OS**](https://github.com/saihardhikreddy/cloudops-os-mcp) | MCP server that reviews Terraform for cost and policy |
